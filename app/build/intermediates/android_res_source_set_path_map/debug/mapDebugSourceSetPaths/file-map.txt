@@ -1,0 +1,8 @@
+jp.ac.jec.cm0106.svlinksample.app-pngs-0 /Volumes/WDC_DATA_HDD/Download/program/Android/SvLinkSample/app/build/generated/res/pngs/debug
+jp.ac.jec.cm0106.svlinksample.app-updated_navigation_xml-1 /Volumes/WDC_DATA_HDD/Download/program/Android/SvLinkSample/app/build/generated/updated_navigation_xml/debug
+jp.ac.jec.cm0106.svlinksample.app-packageDebugResources-2 /Volumes/WDC_DATA_HDD/Download/program/Android/SvLinkSample/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+jp.ac.jec.cm0106.svlinksample.app-packageDebugResources-3 /Volumes/WDC_DATA_HDD/Download/program/Android/SvLinkSample/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+jp.ac.jec.cm0106.svlinksample.app-debug-4 /Volumes/WDC_DATA_HDD/Download/program/Android/SvLinkSample/app/build/intermediates/merged_res/debug/mergeDebugResources
+jp.ac.jec.cm0106.svlinksample.app-debug-5 /Volumes/WDC_DATA_HDD/Download/program/Android/SvLinkSample/app/src/debug/res
+jp.ac.jec.cm0106.svlinksample.app-main-6 /Volumes/WDC_DATA_HDD/Download/program/Android/SvLinkSample/app/src/main/res
+gradleHome-0 /Users/makoto/.gradle
