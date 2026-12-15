@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">SvLinkSample</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="title1">順位</string>
+    <string name="title2">ユーザ名</string>
+    <string name="title3">得点</string>
+    <string name="title4">ゲームモード</string>
 </resources>
